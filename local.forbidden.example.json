@@ -1,0 +1,7 @@
+{
+  "defaultVolumeName": "LockedDrive",
+  "forbiddenNames": ["my important usb"],
+  "forbiddenSerials": [],
+  "forbiddenUSB": [],
+  "forbiddenNameFragments": []
+}

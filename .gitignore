@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.ldfkey
+local.forbidden.json
+keychain-store
+*.app/
+App/build/
